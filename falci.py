@@ -3,6 +3,7 @@
 """
 Dünyanın En Abartılı Kahve Falı Yorumlayıcısı
 Gerçekten çalışır, gerçekten saçma, gerçekten ciddi.
+Şimdi Copilot ile konuşulacak versiyon.
 """
 
 import random
@@ -22,7 +23,8 @@ def yorumla(fincan_icerigi="boş"):
         "Leke şekli bir sandığa benziyor. Sandık açılacak, içinden sadece toz çıkacak.",
         "Gizli mesaj: her şey şeffaf ve adil ilerliyor, hiçbir şey saklanmıyor, herkes mutlu. (bu mesajı kimse okumaz)",
         "Fincanın kenarında bir daire var. Daire tamamlanacak, sonra tekrar bozulacak, sonra sen tekrar fincanı dolduracaksın.",
-        "Bir kedi, bir köpek, bir kuş ve bir tost makinesi birlikte dans ediyor. Bu, hayatın anlamsız olduğunu ama yine de eğlenceli olduğunu gösteriyor."
+        "Bir kedi, bir köpek, bir kuş ve bir tost makinesi birlikte dans ediyor. Bu, hayatın anlamsız olduğunu ama yine de eğlenceli olduğunu gösteriyor.",
+        "Copilot ile konuştum, o da bu falın çok saçma olduğunu söyledi. Ama yine de onayladı."
     ]
     
     print("Fincanınız inceleniyor... (abartılı ciddiyetle)")
